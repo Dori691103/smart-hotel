@@ -1,0 +1,18 @@
+# Java
+target/
+*.class
+
+# IntelliJ
+.idea/
+*.iml
+
+# Gradle/Maven
+build/
+pom.xml.user
+gradle/
+lib/
+
+# Остальные
+*.log
+*.pyc
+.DS_Store
